@@ -1,0 +1,10 @@
+{
+  "main_volume": 0.7264150943396226,
+  "main_on": true,
+  "ambient_master": 0.9767441860465115,
+  "ambient": {
+    "rain": false,
+    "ocean": false,
+    "forest": false
+  }
+}
